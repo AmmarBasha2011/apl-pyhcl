@@ -1,20 +1,20 @@
 {
-  "name": "pyhcl",
-  "package": "pyhcl",
-  "version": "1.0.0",
-  "title": "مكتبة pyhcl — مكتبة hcl للغة APL للغة APL",
-  "description": "مكتبة hcl للغة APL. كلمات عربية للغة APL تلف حزمة hcl.",
-  "entry": "pyhcl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyhcl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyhcl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyhcl"
+ "name": "pyhcl",
+ "package": "pyhcl",
+ "version": "1.0.0",
+ "title": "مكتبة pyhcl للغة APL",
+ "description": "مكتبة hcl للغة APL. كلمات عربية للغة APL تلف حزمة hcl.",
+ "entry": "pyhcl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyhcl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyhcl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyhcl"
 }
